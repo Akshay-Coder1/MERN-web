@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form>
+        Only input do specify any type
+        <input />
+        <br>
+        Text
+        <input type="text" />
+        <br>
+        Password
+        <input type="password"/>
+        <br>
+        Email
+        <input type="email"/>
+        <br>
+        Time
+        <input type="time"/>
+        <br>
+        Color
+        <input type="color"/>
+        <br>
+
+    </form>
+<br>
+<br>
+<hr>
+    <form action="Server">
+        <label for = "username">UserName : </label>
+        <input type="text" placeholder="Enter Your Name" id="username"/>
+        <br>
+        <label for="password">Password : </label>
+        <input type="password" placeholder="Enter Your Password" id="password"/>
+        <br>
+        <label for="age">Enter Age : </label>
+        <input type="number" placeholder="Enter Age" id="age"/>
+        <br>
+        <button>Submit</button>
+        <br>
+        <!--  button type is good to used instead of using input type button -->
+        <button type="submit">Submit 1</button>
+        <button type="button">button 2</button>
+        <button type="reset">Reset 3</button>
+
+        <br>
+        <input type="submit"/>
+        <input type="button" value="button 1"/>
+        <input type="reset" value="reset"/>
+        <input type="submit" value="submit 2"/>
+    </form>
+
+    <hr>
+    <form action="">
+        <label for = "username">UserName : </label>
+        <input type="text" placeholder="Enter Your Name" name="name" id="username"/>
+        <br>
+        <label for="password">Password : </label>
+        <input type="password" placeholder="Enter Your Password" name="pass" id="password"/>
+        <br>
+        <button>Submit</button>
+    </form>
+
+    <hr>
+    <form action="https://www.youtube.com/results?search_query">
+        <label for = "username">UserName : </label>
+        <input type="text" placeholder="Search on youtube" name="search_query" id="username"/>
+        <br>
+       
+        <button>Submit</button>
+    </form>
+    <br>
+
+    <hr>
+    <form action="server">
+        <input type="checkbox" name="age" id="ageid" checked/>
+        <label for="ageid">I am 18+</label>
+        <button>Submit</button>
+    </form>
+
+    <br>
+    <hr>
+    <div>
+        <form action="server">
+            checkbox
+            <input type="checkbox" name="sub" id="maths" value="Maths" />
+            <label for="maths">Maths</label>
+            <input type="checkbox" name="sub" id="eng" value="Eng"/>
+            <label for="eng">Eng</label>
+            <input type="checkbox" name="sub" id="marathi" value="marathi"/>
+            <label for="marathi">Marathi</label>
+            <button>Submit</button>
+        </form>
+    </div>
+    <hr>
+    <div>
+        <form action="server">
+            RadioButton
+            <input type="radio" name="fruits" id="apple" value="apple" />
+            <label for="apple">Apple</label>
+            <input type="radio" name="fruits" id="banana" value="banana"/>
+            <label for="banana">Banana</label>
+            <input type="radio" name="fruits" id="mango" value="mango"/>
+            <label for="mango">Mango</label>
+            <button>Submit</button>
+        </form>
+    </div>
+    <br>
+    <div>
+        <form action="server">
+            Dropdown using select
+        </br>
+        <select name="profession" id="profession_id">
+            <option>Select your option</option>
+            <option value="Stud" selected>Student</option>
+            <option value="Developer" >Developer</option>
+            <!--we can use selected or unselected-->
+        </select>
+        <button>submit</button>
+        <div>
+            <hr>
+            Range or SeekBar(Android)
+            <label for="r">Set Volume</label>
+            <input type="range" id="r" min="0" max="100" step="10" value="70" name="vol">
+            <button>submit</button>
+        </div>
+        <div>
+            <hr>
+            textarea
+            <label for="feedback">Please provide your feedback</label>
+            <textarea id="feedback" placeholder="Enter your feedback here..." name="Feedback" rows="5" cols="25"></textarea>
+            <button>submit</button>
+         </div>
+        </form> 
+
+    </div>
+
+</body>
+</html>
